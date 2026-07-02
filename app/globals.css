@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff8fb;
+  color: #222;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* balloon */
+@keyframes float {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(-120vh);
+  }
+}
+
+.animate-float {
+  animation: float 10s linear infinite;
+}
